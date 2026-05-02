@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Virus Project</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background: radial-gradient(circle at top, #0b1220, #05070f);
+  color:white;
+  overflow:hidden;
+}
+
+header{
+  text-align:center;
+  padding:15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+}
+
+h1{color:#00ff88; text-shadow:0 0 15px #00ff88;}
+
+.slide{
+  position:absolute;
+  width:100%;
+  padding:30px;
+  top:80px;
+  opacity:0;
+  transition:0.7s;
+}
+
+.active{opacity:1;}
+
+.card{
+  background: rgba(255,255,255,0.07);
+  padding:20px;
+  border-radius:15px;
+  margin-top:15px;
+}
+
+img{
+  width:100%;
+  max-width:400px;
+  margin-top:15px;
+  border-radius:12px;
+}
+
+.nav{
+  position:fixed;
+  bottom:20px;
+  width:100%;
+  text-align:center;
+}
+
+button{
+  padding:10px 15px;
+  margin:10px;
+  border:none;
+  border-radius:10px;
+  background:#00ff88;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🧬 Virus Project</h1>
+</header>
+
+<!-- TEMPLATE SLIDE FUNCTION -->
+<script>
+let index = 0;
+function showSlide(i){
+  let slides = document.querySelectorAll(".slide");
+  slides.forEach(s=>s.classList.remove("active"));
+  slides[i].classList.add("active");
+}
+function next(){index=(index+1)%15;showSlide(index);}
+function prev(){index=(index-1+15)%15;showSlide(index);}
+</script>
+
+<!-- SLIDES -->
+
+<div class="slide active">
+<h2>1. Living vs Nonliving</h2>
+<div class="card">
+<p>Viruses are microscopic particles that infect living organisms. They contain genetic material inside a protein coat. Viruses cannot reproduce without a host cell. They do not carry out metabolism on their own. They do not grow or develop like living organisms. Because of this, scientists debate whether viruses are alive or nonliving.</p>
+<img src="https://source.unsplash.com/400x300/?virus">
+</div>
+</div>
+
+<div class="slide">
+<h2>2. Nucleic Acids Overview</h2>
+<div class="card">
+<p>Viruses contain either DNA or RNA as their genetic material. DNA stores long-term genetic instructions. RNA helps create proteins inside cells. Viral nucleic acids control how viruses reproduce. Some viruses use RNA instead of DNA to infect cells. This allows them to mutate quickly.</p>
+<img src="https://source.unsplash.com/400x300/?dna">
+</div>
+</div>
+
+<div class="slide">
+<h2>3. Cellular Membrane</h2>
+<div class="card">
+<p>The cell membrane surrounds and protects the cell. It is made of a phospholipid bilayer. Proteins in the membrane help control movement. Viruses attach to receptors on the membrane. This allows them to enter the cell. The membrane is flexible and constantly moving.</p>
+<img src="https://source.unsplash.com/400x300/?cell">
+</div>
+</div>
+
+<div class="slide">
+<h2>4. Cellular Transport</h2>
+<div class="card">
+<p>Cells move materials using transport systems. Passive transport does not require energy. Active transport requires energy from the cell. Osmosis moves water across membranes. Endocytosis allows cells to take in materials. Viruses often use endocytosis to enter cells.</p>
+<img src="https://source.unsplash.com/400x300/?microscope">
+</div>
+</div>
+
+<div class="slide">
+<h2>5. Cellular Processes</h2>
+<div class="card">
+<p>Cells contain organelles that perform specific functions. The nucleus controls cell activities. Ribosomes make proteins. Mitochondria produce energy. The endoplasmic reticulum helps transport materials. These processes are essential for life.</p>
+<img src="https://source.unsplash.com/400x300/?biology">
+</div>
+</div>
+
+<div class="slide">
+<h2>6. Viral Replication</h2>
+<div class="card">
+<p>Viruses enter a host cell to replicate. They release their genetic material inside. The host cell is forced to make viral parts. New viruses are assembled inside the cell. The cell eventually bursts or releases viruses. This spreads infection.</p>
+<img src="https://source.unsplash.com/400x300/?infection">
+</div>
+</div>
+
+<div class="slide">
+<h2>7. Proteins</h2>
+<div class="card">
+<p>Proteins are made of amino acids. They perform many important functions. Enzymes are proteins that speed up reactions. Viruses use proteins to infect cells. Viral proteins help build new virus particles. Proteins are essential for life.</p>
+<img src="https://source.unsplash.com/400x300/?protein">
+</div>
+</div>
+
+<div class="slide">
+<h2>8. Viral Spread</h2>
+<div class="card">
+<p>Viruses spread between hosts in many ways. They can travel through air droplets. Some spread through direct contact. Others spread through contaminated surfaces. Viruses can also spread through body fluids. This makes them highly infectious.</p>
+<img src="https://source.unsplash.com/400x300/?virus,spread">
+</div>
+</div>
+
+<div class="slide">
+<h2>9. Homeostasis</h2>
+<div class="card">
+<p>Homeostasis is the maintenance of stable conditions. Cells regulate temperature and pH levels. They control internal balance. This keeps organisms functioning properly. Stable conditions are necessary for survival. Cells constantly adjust to maintain balance.</p>
+<img src="https://source.unsplash.com/400x300/?balance">
+</div>
+</div>
+
+<div class="slide">
+<h2>10. Disruption of Homeostasis</h2>
+<div class="card">
+<p>Viruses disrupt normal cell functions. They interfere with cell processes. This causes imbalance in the body. Cells may die or malfunction. This leads to disease symptoms. The body struggles to maintain stability.</p>
+<img src="https://source.unsplash.com/400x300/?illness">
+</div>
+</div>
+
+<div class="slide">
+<h2>11. Genetic Basis for Evolution</h2>
+<div class="card">
+<p>Genetic variation drives evolution. Mutations change DNA sequences. These changes can be beneficial or harmful. Viruses mutate rapidly. This allows them to adapt quickly. Evolution helps viruses survive.</p>
+<img src="https://source.unsplash.com/400x300/?evolution">
+</div>
+</div>
+
+<div class="slide">
+<h2>12. Overview of Evolution</h2>
+<div class="card">
+<p>Evolution is the change in species over time. It occurs through natural selection. Organisms with advantages survive. They pass traits to offspring. Viruses evolve very quickly. This makes them harder to control.</p>
+<img src="https://source.unsplash.com/400x300/?science">
+</div>
+</div>
+
+<div class="slide">
+<h2>13. Recommendations</h2>
+<div class="card">
+<p>Preventing viruses is very important. Washing hands reduces spread. Vaccines help build immunity. Avoiding sick people lowers risk. Wearing masks can protect others. Good hygiene keeps people safe.</p>
+<img src="https://source.unsplash.com/400x300/?health">
+</div>
+</div>
+
+<div class="slide">
+<h2>14. Summary</h2>
+<div class="card">
+<p>Viruses are unique infectious agents. They depend on host cells to survive. They affect many biological systems. Understanding them helps prevent disease. Science continues to study viruses. Knowledge leads to better treatments.</p>
+<img src="https://source.unsplash.com/400x300/?lab">
+</div>
+</div>
+
+<div class="slide">
+<h2>15. Conclusion</h2>
+<div class="card">
+<p>Viruses play a major role in biology. They challenge our definition of life. They impact health worldwide. Studying viruses is important for medicine. Scientists continue to research them. This helps protect human life.</p>
+<img src="https://source.unsplash.com/400x300/?medical">
+</div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+<button onclick="prev()">⬅</button>
+<button onclick="next()">➡</button>
+</div>
+
+</body>
+</html>
